@@ -1,0 +1,2 @@
+# 1_shell_scripting_practice
+shell_scripting_practice
